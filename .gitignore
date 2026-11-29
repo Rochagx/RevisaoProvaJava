@@ -1,0 +1,6 @@
+# Classes compiladas pelo VS Code / javac
+bin/
+*.class
+
+# Sistema
+.DS_Store
